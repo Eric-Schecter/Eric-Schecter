@@ -1,0 +1,51 @@
+name: Agent Orbit profile card
+
+on:
+  schedule:
+    - cron: '23 * * * *'
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths:
+      - '.github/workflows/agent-orbit.yml'
+      - '.github/agent-orbit/**'
+
+permissions:
+  contents: write
+
+concurrency:
+  group: agent-orbit-card
+  cancel-in-progress: false
+
+jobs:
+  refresh:
+    if: github.repository == 'Eric-Schecter/Eric-Schecter' && github.ref == 'refs/heads/main'
+    runs-on: ubuntu-24.04
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@d23441a48e516b6c34aea4fa41551a30e30af803 # v6
+        with:
+          persist-credentials: false
+      - name: Load the public dashboard's model decoder and counter
+        uses: actions/checkout@d23441a48e516b6c34aea4fa41551a30e30af803 # v6
+        with:
+          repository: Eric-Schecter/agent-orbit
+          ref: 7b98524000438b54c72065f1131bc2d1aa99b2d1
+          persist-credentials: false
+          path: dashboard
+          sparse-checkout-cone-mode: false
+          sparse-checkout: |
+            /docs/cloud.mjs
+            /docs/guest-cache.mjs
+            /docs/public-feed.mjs
+            /docs/firebase-config.json
+            /docs/model-ids.mjs
+            /docs/usage.js
+      - name: Read public data and render the seven-day breakdown
+        run: |
+          node .github/agent-orbit/public-usage.mjs dashboard "$RUNNER_TEMP/totals.json"
+          node .github/agent-orbit/render.mjs "$RUNNER_TEMP/totals.json" "$RUNNER_TEMP/orbit.svg"
+      - name: Publish the SVG only
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: bash .github/agent-orbit/publish.sh "$RUNNER_TEMP/orbit.svg"

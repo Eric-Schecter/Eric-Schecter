@@ -32,6 +32,8 @@
   </a>
 </p> -->
 
+[![Agent Orbit · Token usage by model over the last 7 days](https://raw.githubusercontent.com/Eric-Schecter/Eric-Schecter/orbit-card/orbit.svg)](https://eric-schecter.github.io/agent-orbit/#models)
+
 ![](./profile-3d-contrib/profile-night-view.svg)
 
 ![Snake animation](https://github.com/Eric-Schecter/Eric-Schecter/blob/output/github-contribution-grid-snake.svg)
