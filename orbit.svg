@@ -1,0 +1,183 @@
+<svg width="960" height="441" viewBox="0 0 960 441" xmlns="http://www.w3.org/2000/svg" role="img" aria-labelledby="title desc">
+<title id="title">3,206,522,179 tokens in the last 7 days across 10 named models and unspecified usage</title>
+<desc id="desc">GPT-6.3 Astra – 2,673,406,560 tokens. DeepSeek Flash – 229,954,396 tokens. DeepSeek V4.1 Flash – 110,740,562 tokens. Gemini 4 Neon – 110,305,498 tokens. Gemini 4 Neon H – 39,206,212 tokens. GPT-6.1 Sol – 26,357,267 tokens. GPT-6.2 Sol – 11,006,355 tokens. GPT-6 Luna – 2,265,491 tokens. Gemini 4 Hydrogen Tiered High – 1,691,768 tokens. Gemini 4 Hydrogen – 25,580 tokens. Unspecified model – 1,562,490 tokens. Includes cached input. Updated Dec 19, 2026  ·  14:16 UTC.</desc>
+<defs>
+  <radialGradient id="field"><stop stop-color="#153449"/><stop offset=".64" stop-color="#102338"/><stop offset="1" stop-color="#0b1424"/></radialGradient>
+  <radialGradient id="aura"><stop stop-color="#7ffde8" stop-opacity=".75"/><stop offset="1" stop-color="#39cbaf" stop-opacity="0"/></radialGradient>
+  <linearGradient id="line"><stop stop-color="#547e99" stop-opacity=".8"/><stop offset=".5" stop-color="#203348"/><stop offset="1" stop-color="#58bdc9" stop-opacity=".8"/></linearGradient>
+  <style>
+  text {font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Arial, sans-serif; font-variant-numeric:tabular-nums}
+  .tag {font-size:11px;letter-spacing:1.7px;font-weight:600;fill:#94aec8}
+  @media (prefers-reduced-motion: no-preference) {
+    .satellite {animation:spin 30s linear infinite}
+    @keyframes spin {to {transform: rotate(360deg)}}
+  }
+  </style>
+</defs>
+<rect x=".5" y=".5" width="959" height="440" rx="17" stroke="#26364d" fill="#0b1424"/>
+<circle cx="186" cy="218" r="185" fill="url(#field)"/>
+<circle cx="52" cy="55" r="0.5" fill="#7bbbeb" opacity="0.19"/><circle cx="319" cy="198" r="0.5" fill="#7bbbeb" opacity="0.49000000000000005"/><circle cx="69" cy="185" r="0.75" fill="#7bbbeb" opacity="0.19"/><circle cx="247" cy="68" r="0.5" fill="#7bbbeb" opacity="0.39"/><circle cx="336" cy="301" r="0.75" fill="#7bbbeb" opacity="0.49000000000000005"/><circle cx="86" cy="279" r="1" fill="#7bbbeb" opacity="0.19"/><circle cx="175" cy="339" r="0.5" fill="#7bbbeb" opacity="0.29000000000000004"/><circle cx="353" cy="368" r="1" fill="#7bbbeb" opacity="0.49000000000000005"/><circle cx="103" cy="337" r="0.5" fill="#7bbbeb" opacity="0.19"/><circle cx="192" cy="51" r="0.75" fill="#7bbbeb" opacity="0.29000000000000004"/><circle cx="31" cy="62" r="0.5" fill="#7bbbeb" opacity="0.49000000000000005"/><circle cx="120" cy="359" r="0.75" fill="#7bbbeb" opacity="0.19"/><circle cx="209" cy="64" r="1" fill="#7bbbeb" opacity="0.29000000000000004"/><circle cx="298" cy="188" r="0.5" fill="#7bbbeb" opacity="0.39"/><circle cx="48" cy="57" r="0.75" fill="#7bbbeb" opacity="0.49000000000000005"/><circle cx="137" cy="345" r="1" fill="#7bbbeb" opacity="0.19"/><circle cx="226" cy="378" r="0.5" fill="#7bbbeb" opacity="0.29000000000000004"/><circle cx="315" cy="156" r="0.75" fill="#7bbbeb" opacity="0.39"/><circle cx="65" cy="353" r="1" fill="#7bbbeb" opacity="0.49000000000000005"/><circle cx="243" cy="319" r="0.75" fill="#7bbbeb" opacity="0.29000000000000004"/><circle cx="332" cy="88" r="1" fill="#7bbbeb" opacity="0.39"/><circle cx="82" cy="276" r="0.5" fill="#7bbbeb" opacity="0.49000000000000005"/><circle cx="349" cy="321" r="0.5" fill="#7bbbeb" opacity="0.39"/><circle cx="188" cy="87" r="1" fill="#7bbbeb" opacity="0.19"/><circle cx="277" cy="93" r="0.5" fill="#7bbbeb" opacity="0.29000000000000004"/><circle cx="27" cy="181" r="0.75" fill="#7bbbeb" opacity="0.39"/><circle cx="116" cy="351" r="1" fill="#7bbbeb" opacity="0.49000000000000005"/><circle cx="294" cy="263" r="0.75" fill="#7bbbeb" opacity="0.29000000000000004"/><circle cx="44" cy="342" r="1" fill="#7bbbeb" opacity="0.39"/><circle cx="222" cy="72" r="0.75" fill="#7bbbeb" opacity="0.19"/><circle cx="311" cy="60" r="1" fill="#7bbbeb" opacity="0.29000000000000004"/><circle cx="61" cy="130" r="0.5" fill="#7bbbeb" opacity="0.39"/><circle cx="328" cy="158" r="0.5" fill="#7bbbeb" opacity="0.29000000000000004"/><circle cx="167" cy="362" r="1" fill="#7bbbeb" opacity="0.49000000000000005"/><circle cx="345" cy="220" r="0.75" fill="#7bbbeb" opacity="0.29000000000000004"/><circle cx="184" cy="69" r="0.5" fill="#7bbbeb" opacity="0.49000000000000005"/><circle cx="23" cy="246" r="1" fill="#7bbbeb" opacity="0.29000000000000004"/><circle cx="201" cy="77" r="0.75" fill="#7bbbeb" opacity="0.49000000000000005"/><circle cx="290" cy="284" r="1" fill="#7bbbeb" opacity="0.19"/><circle cx="40" cy="236" r="0.5" fill="#7bbbeb" opacity="0.29000000000000004"/><circle cx="218" cy="386" r="1" fill="#7bbbeb" opacity="0.49000000000000005"/><circle cx="307" cy="247" r="0.5" fill="#7bbbeb" opacity="0.19"/><circle cx="57" cy="190" r="0.75" fill="#7bbbeb" opacity="0.29000000000000004"/><circle cx="324" cy="174" r="0.75" fill="#7bbbeb" opacity="0.19"/><circle cx="74" cy="108" r="1" fill="#7bbbeb" opacity="0.29000000000000004"/>
+<g transform="translate(32 32) rotate(-32)">
+  <circle r="9" stroke="#68edcf" fill="none" stroke-width="1.6"/>
+  <ellipse rx="15" ry="4.3" stroke="#68edcf" stroke-width="1.45" fill="none"/>
+  <circle cx="11.5" cy="-2.7" r="2.1" fill="#c2fff2"/>
+</g>
+<text x="56" y="38" font-size="19" font-weight="650" fill="#e5f1ff">Agent Orbit</text>
+<g transform="translate(186 218)">
+  <ellipse rx="183" ry="56" transform="rotate(-30)" stroke="url(#line)" fill="none"/>
+  <circle r="137" fill="#0d1c2e" stroke="#223b50"/>
+  <circle r="147" stroke="#365066" stroke-dasharray="1 6.7" stroke-width="2" fill="none"/>
+  <circle r="125" fill="none" stroke="#20344a" stroke-width="11"/>
+  <path d="M 1.375 -124.992 A 125 125 0 1 1 -108.777 -61.584" stroke="#51e1c1" stroke-width="11" fill="none"><title>GPT-6.3 Astra · 2,673,406,560 tokens</title></path>
+<path d="M -107.396 -63.962 A 125 125 0 0 1 -71.100 -102.810" stroke="#a691ff" stroke-width="11" fill="none"><title>DeepSeek Flash · 229,954,396 tokens</title></path>
+<path d="M -68.821 -104.349 A 125 125 0 0 1 -47.298 -115.706" stroke="#d1acff" stroke-width="11" fill="none"><title>DeepSeek V4.1 Flash · 110,740,562 tokens</title></path>
+<path d="M -44.741 -116.719 A 125 125 0 0 1 -21.382 -123.158" stroke="#58abff" stroke-width="11" fill="none"><title>Gemini 4 Neon · 110,305,498 tokens</title></path>
+<path d="M -19.457 -123.476 A 125 125 0 0 1 -11.072 -124.509" stroke="#9acbff" stroke-width="11" fill="none"><title>Gemini 4 Neon H · 39,206,212 tokens</title></path>
+<path d="M -10.112 -124.590 A 125 125 0 0 1 -4.441 -124.921" stroke="#aceecb" stroke-width="11" fill="none"><title>GPT-6.1 Sol · 26,357,267 tokens</title></path>
+<path d="M -3.892 -124.939 A 125 125 0 0 1 -1.520 -124.991" stroke="#87e5bd" stroke-width="11" fill="none"><title>GPT-6.2 Sol · 11,006,355 tokens</title></path>
+<path d="M -1.325 -124.993 A 125 125 0 0 1 -0.837 -124.997" stroke="#b6f5e6" stroke-width="11" fill="none"><title>GPT-6 Luna · 2,265,491 tokens</title></path>
+<path d="M -0.778 -124.998 A 125 125 0 0 1 -0.414 -124.999" stroke="#aedfff" stroke-width="11" fill="none"><title>Gemini 4 Hydrogen Tiered High · 1,691,768 tokens</title></path>
+<path d="M -0.389 -124.999 A 125 125 0 0 1 -0.383 -124.999" stroke="#70cff4" stroke-width="11" fill="none"><title>Gemini 4 Hydrogen · 25,580 tokens</title></path>
+<path d="M -0.360 -124.999 A 125 125 0 0 1 -0.023 -125.000" stroke="#72849e" stroke-width="11" fill="none"><title>Unspecified model · 1,562,490 tokens</title></path>
+  <circle r="112" stroke="#203b50" fill="url(#field)"/>
+  <g class="satellite"><circle cx="117" cy="-89" r="16" fill="url(#aura)"/><circle cx="117" cy="-89" r="4" fill="#aaffed"/></g>
+  <g text-anchor="middle">
+    <text y="-45" class="tag" fill="#a9c6e1">TOTAL TOKENS</text>
+    <text y="15" fill="#f1f9ff" letter-spacing="-2" font-size="56" font-weight="700">3.21B</text>
+    <text y="42" font-size="15" fill="#b3ccdf">3,206,522,179</text>
+    <text y="75" font-size="14" fill="#6de6cc" font-weight="600">10 models</text>
+  </g>
+</g>
+<g transform="translate(375 0)">
+  <text y="38" font-size="19" font-weight="600" fill="#edf5ff">Model usage</text>
+  <rect x="455" y="17" rx="13" width="101" height="26" fill="#133333"/>
+  <text x="505.5" y="35" font-size="13" font-weight="600" text-anchor="middle" fill="#7be7cd">Last 7 days</text>
+</g>
+<path d="M375 57H930" stroke="#27364a"/>
+<g transform="translate(0 81)">
+    
+    <circle cx="383" r="4.1" fill="#51e1c1"/>
+    <text x="400" y="5" fill="#e0e9f6" font-size="15" font-weight="650">GPT-6.3 Astra</text>
+    <g transform="translate(649 -3)">
+      <rect width="100" height="6" rx="3" fill="#202f45"/>
+      <rect width="83.3740" height="6" rx="3.0000" fill="#51e1c1"/>
+    </g>
+    <text x="865" y="5" text-anchor="end" font-size="15" fill="#e1ecfa">2,673,406,560</text>
+    <text x="931" y="5" text-anchor="end" font-size="14" fill="#51e1c1">83.4%</text>
+  </g>
+<g transform="translate(0 110)">
+    
+    <circle cx="383" r="4.1" fill="#a691ff"/>
+    <text x="400" y="5" fill="#e0e9f6" font-size="15" font-weight="500">DeepSeek Flash</text>
+    <g transform="translate(649 -3)">
+      <rect width="100" height="6" rx="3" fill="#202f45"/>
+      <rect width="7.1715" height="6" rx="3.0000" fill="#a691ff"/>
+    </g>
+    <text x="865" y="5" text-anchor="end" font-size="15" fill="#e1ecfa">229,954,396</text>
+    <text x="931" y="5" text-anchor="end" font-size="14" fill="#a691ff">7.2%</text>
+  </g>
+<g transform="translate(0 139)">
+    
+    <circle cx="383" r="4.1" fill="#d1acff"/>
+    <text x="400" y="5" fill="#e0e9f6" font-size="15" font-weight="500">DeepSeek V4.1 Flash</text>
+    <g transform="translate(649 -3)">
+      <rect width="100" height="6" rx="3" fill="#202f45"/>
+      <rect width="3.4536" height="6" rx="1.7268" fill="#d1acff"/>
+    </g>
+    <text x="865" y="5" text-anchor="end" font-size="15" fill="#e1ecfa">110,740,562</text>
+    <text x="931" y="5" text-anchor="end" font-size="14" fill="#d1acff">3.5%</text>
+  </g>
+<g transform="translate(0 168)">
+    
+    <circle cx="383" r="4.1" fill="#58abff"/>
+    <text x="400" y="5" fill="#e0e9f6" font-size="15" font-weight="500">Gemini 4 Neon</text>
+    <g transform="translate(649 -3)">
+      <rect width="100" height="6" rx="3" fill="#202f45"/>
+      <rect width="3.4400" height="6" rx="1.7200" fill="#58abff"/>
+    </g>
+    <text x="865" y="5" text-anchor="end" font-size="15" fill="#e1ecfa">110,305,498</text>
+    <text x="931" y="5" text-anchor="end" font-size="14" fill="#58abff">3.4%</text>
+  </g>
+<g transform="translate(0 197)">
+    
+    <circle cx="383" r="4.1" fill="#9acbff"/>
+    <text x="400" y="5" fill="#e0e9f6" font-size="15" font-weight="500">Gemini 4 Neon H</text>
+    <g transform="translate(649 -3)">
+      <rect width="100" height="6" rx="3" fill="#202f45"/>
+      <rect width="1.2227" height="6" rx="0.6114" fill="#9acbff"/>
+    </g>
+    <text x="865" y="5" text-anchor="end" font-size="15" fill="#e1ecfa">39,206,212</text>
+    <text x="931" y="5" text-anchor="end" font-size="14" fill="#9acbff">1.2%</text>
+  </g>
+<g transform="translate(0 226)">
+    
+    <circle cx="383" r="4.1" fill="#aceecb"/>
+    <text x="400" y="5" fill="#e0e9f6" font-size="15" font-weight="500">GPT-6.1 Sol</text>
+    <g transform="translate(649 -3)">
+      <rect width="100" height="6" rx="3" fill="#202f45"/>
+      <rect width="0.8220" height="6" rx="0.4110" fill="#aceecb"/>
+    </g>
+    <text x="865" y="5" text-anchor="end" font-size="15" fill="#e1ecfa">26,357,267</text>
+    <text x="931" y="5" text-anchor="end" font-size="14" fill="#aceecb">0.8%</text>
+  </g>
+<g transform="translate(0 255)">
+    
+    <circle cx="383" r="4.1" fill="#87e5bd"/>
+    <text x="400" y="5" fill="#e0e9f6" font-size="15" font-weight="500">GPT-6.2 Sol</text>
+    <g transform="translate(649 -3)">
+      <rect width="100" height="6" rx="3" fill="#202f45"/>
+      <rect width="0.3432" height="6" rx="0.1716" fill="#87e5bd"/>
+    </g>
+    <text x="865" y="5" text-anchor="end" font-size="15" fill="#e1ecfa">11,006,355</text>
+    <text x="931" y="5" text-anchor="end" font-size="14" fill="#87e5bd">0.3%</text>
+  </g>
+<g transform="translate(0 284)">
+    
+    <circle cx="383" r="4.1" fill="#b6f5e6"/>
+    <text x="400" y="5" fill="#e0e9f6" font-size="15" font-weight="500">GPT-6 Luna</text>
+    <g transform="translate(649 -3)">
+      <rect width="100" height="6" rx="3" fill="#202f45"/>
+      <rect width="0.0707" height="6" rx="0.0353" fill="#b6f5e6"/>
+    </g>
+    <text x="865" y="5" text-anchor="end" font-size="15" fill="#e1ecfa">2,265,491</text>
+    <text x="931" y="5" text-anchor="end" font-size="14" fill="#b6f5e6">0.1%</text>
+  </g>
+<g transform="translate(0 313)">
+    
+    <circle cx="383" r="4.1" fill="#aedfff"/>
+    <text x="400" y="5" fill="#e0e9f6" font-size="15" font-weight="500">Gemini 4 Hydrogen Tiered High</text>
+    <g transform="translate(649 -3)">
+      <rect width="100" height="6" rx="3" fill="#202f45"/>
+      <rect width="0.0528" height="6" rx="0.0264" fill="#aedfff"/>
+    </g>
+    <text x="865" y="5" text-anchor="end" font-size="15" fill="#e1ecfa">1,691,768</text>
+    <text x="931" y="5" text-anchor="end" font-size="14" fill="#aedfff">0.1%</text>
+  </g>
+<g transform="translate(0 342)">
+    
+    <circle cx="383" r="4.1" fill="#70cff4"/>
+    <text x="400" y="5" fill="#e0e9f6" font-size="15" font-weight="500">Gemini 4 Hydrogen</text>
+    <g transform="translate(649 -3)">
+      <rect width="100" height="6" rx="3" fill="#202f45"/>
+      <rect width="0.0008" height="6" rx="0.0004" fill="#70cff4"/>
+    </g>
+    <text x="865" y="5" text-anchor="end" font-size="15" fill="#e1ecfa">25,580</text>
+    <text x="931" y="5" text-anchor="end" font-size="14" fill="#70cff4">&lt;0.1%</text>
+  </g>
+<g transform="translate(0 371)">
+    <path d="M375 -17H930" stroke="#2a374d"/>
+    <circle cx="383" r="4.1" fill="#72849e"/>
+    <text x="400" y="5" fill="#abbdd0" font-size="15" font-weight="500">Unspecified model</text>
+    <g transform="translate(649 -3)">
+      <rect width="100" height="6" rx="3" fill="#202f45"/>
+      <rect width="0.0487" height="6" rx="0.0244" fill="#72849e"/>
+    </g>
+    <text x="865" y="5" text-anchor="end" font-size="15" fill="#e1ecfa">1,562,490</text>
+    <text x="931" y="5" text-anchor="end" font-size="14" fill="#a1b1c7">&lt;0.1%</text>
+  </g>
+
+<path d="M24 395H932" stroke="#24344a"/>
+<text x="26" y="423" font-size="13" fill="#8fa9c1">Updated Dec 19, 2026  ·  14:16 UTC</text>
+<text x="916" y="423" font-size="13" fill="#83dece" text-anchor="end">View model details</text>
+<path d="M925 422l8 -8m-7 0h7v7" transform="translate(0 0)" stroke="#83dece" stroke-linecap="round" stroke-width="1.5" fill="none"/>
+</svg>
